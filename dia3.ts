@@ -39,3 +39,6 @@ console.log("Ganancia neta:", calcularGananciaNeta(pan));
 
 console.log ("Producto:", crochet.nombre);
 console.log ("Ganancia neta:", calcularGananciaNeta(crochet))
+
+// SIGUIENTE PASO: Guardar varios productos juntos dentro de una lista (arreglo / array) para calcularlos todos de golpe.
+export {};
