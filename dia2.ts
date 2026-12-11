@@ -14,3 +14,5 @@ console.log("Ganancia neta del pan:", gananciaPan);
 
 const gananciaCrochet: number = calcularGananciaNeta(5.00, 100.00, 18);
 console.log("Ganancia neta del crochet:", gananciaCrochet);
+
+//SIGUIENTE PASO: Agrupar los datos de cada producto (nombre, costo, precio) en un solo paquete usando un objeto o interface
