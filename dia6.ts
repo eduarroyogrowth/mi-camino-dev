@@ -41,3 +41,5 @@ const reporte: ReporteGanancia[] = catalogo.map((item) => {
 console.log("Reporte final:", reporte)
 
 export {}
+
+// SIGUIENTE PASO: Hacer nuestra primera petición a una API real de internet usando fetch y async/await.
